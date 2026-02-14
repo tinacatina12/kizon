@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Kizon Business Services – Professional business registration, legal support, and government services in Uganda. Company registration, TIN, NGO, land transfer, passport, driving permit, and more. Reliable, efficient, affordable.">
+  <meta name="keywords" content="company registration Uganda, business name registration, TIN registration, NGO registration, URA services, land transfer, passport application, driving permit, motor vehicle transfer, digital number plates, Kampala">
+  <meta name="author" content="Kizon Business Services">
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Kizon Business Services | Uganda's Trusted Business & Legal Support">
+  <meta property="og:description" content="Your partner for company registration, URA services, land transfers, passport applications & more. Professional, transparent, and client‑focused.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80">
+  <meta property="og:url" content="https://www.kizonbusiness.ug">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Kizon Business Services | Professional Business & Legal Support Uganda</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <!-- AOS (Animate On Scroll) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      padding-top: 76px;
+      color: #2c3e50;
+      background-color: #ffffff;
+    }
+    /* Navbar */
+    .navbar {
+      background: rgba(255,255,255,0.98);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    }
+    .navbar-brand {
+      font-weight: 800;
+      color: #0b2e4f !important;
+      font-size: 1.8rem;
+      letter-spacing: -0.5px;
+    }
+    .navbar-brand span {
+      color: #f39c12;
+    }
+    .nav-link {
+      font-weight: 600;
+      color: #2c3e50 !important;
+      margin: 0 6px;
+      transition: 0.3s;
+      position: relative;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: 0;
+      height: 2px;
+      background: #f39c12;
+      transition: 0.3s;
+      transform: translateX(-50%);
+    }
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      width: 80%;
+    }
+    .btn-primary {
+      background: #0b2e4f;
+      border: none;
+      padding: 12px 32px;
+      font-weight: 600;
+      border-radius: 50px;
+      transition: all 0.3s ease;
+    }
+    .btn-primary:hover {
+      background: #f39c12;
+      color: #0b2e4f;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(243,156,18,0.3);
+    }
+    .btn-outline-light {
+      border-radius: 50px;
+      padding: 12px 32px;
+      font-weight: 600;
+    }
+    .btn-outline-light:hover {
+      background: #f39c12;
+      border-color: #f39c12;
+      color: #0b2e4f;
+    }
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(145deg, #0b2e4f 0%, #1e4b7a 100%);
+      color: white;
+      padding: 120px 0;
+      margin-bottom: 40px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -10%;
+      width: 600px;
+      height: 600px;
+      background: rgba(255,255,255,0.03);
+      border-radius: 50%;
+    }
+    .hero h1 {
+      font-weight: 800;
+      font-size: 3.8rem;
+      margin-bottom: 20px;
+      font-family: 'Poppins', sans-serif;
+    }
+    .hero .lead {
+      font-size: 1.4rem;
+      opacity: 0.95;
+    }
+    /* Section Titles */
+    .section-title {
+      font-weight: 700;
+      color: #0b2e4f;
+      margin-bottom: 50px;
+      text-align: center;
+      font-size: 2.5rem;
+      position: relative;
+    }
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: #f39c12;
+      margin: 15px auto 0;
+      border-radius: 2px;
+    }
+    /* Service Cards */
+    .service-card {
+      background: white;
+      border-radius: 20px;
+      padding: 30px 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+      transition: 0.4s;
+      height: 100%;
+      border: 1px solid rgba(0,0,0,0.02);
+      text-align: center;
+    }
+    .service-card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 25px 40px rgba(11,46,79,0.1);
+      border-color: #f39c12;
+    }
+    .service-icon {
+      font-size: 3.5rem;
+      color: #0b2e4f;
+      margin-bottom: 20px;
+    }
+    .service-card h4 {
+      font-weight: 700;
+      margin-bottom: 15px;
+      font-size: 1.4rem;
+    }
+    .service-card p {
+      color: #5d6d7e;
+      font-size: 1rem;
+    }
+    /* Statistics */
+    .stat-item {
+      text-align: center;
+      padding: 30px 20px;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.02);
+    }
+    .stat-number {
+      font-size: 3rem;
+      font-weight: 800;
+      color: #0b2e4f;
+      line-height: 1.2;
+    }
+    .stat-label {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #7f8c8d;
+    }
+    /* Team Cards */
+    .team-card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+      transition: 0.3s;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .team-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(11,46,79,0.1);
+    }
+    .team-img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+    .team-info {
+      padding: 20px;
+    }
+    .team-info h5 {
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: #0b2e4f;
+    }
+    .team-info p {
+      color: #7f8c8d;
+      font-size: 0.95rem;
+    }
+    /* Testimonial Swiper */
+    .testimonial-card {
+      background: white;
+      border-radius: 20px;
+      padding: 35px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+      margin: 20px 0;
+      border: 1px solid #f0f0f0;
+    }
+    .testimonial-text {
+      font-size: 1.1rem;
+      font-style: italic;
+      color: #2c3e50;
+      margin-bottom: 20px;
+    }
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    .author-img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .author-info h6 {
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: #0b2e4f;
+    }
+    .swiper-pagination-bullet-active {
+      background: #f39c12 !important;
+    }
+    /* FAQ Accordion */
+    .accordion-item {
+      border: none;
+      margin-bottom: 15px;
+      border-radius: 12px !important;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+    }
+    .accordion-button {
+      font-weight: 600;
+      color: #0b2e4f;
+      background: white;
+      padding: 20px;
+    }
+    .accordion-button:not(.collapsed) {
+      background: #f8f9fa;
+      color: #0b2e4f;
+      box-shadow: none;
+    }
+    .accordion-button:focus {
+      box-shadow: none;
+      border-color: rgba(243,156,18,0.5);
+    }
+    .accordion-body {
+      padding: 20px;
+      background: #f8f9fa;
+    }
+    /* Contact Info Box */
+    .contact-info {
+      background: linear-gradient(145deg, #0b2e4f 0%, #1a4b75 100%);
+      color: white;
+      padding: 50px 30px;
+      border-radius: 24px;
+      height: 100%;
+    }
+    .contact-info i {
+      font-size: 2.2rem;
+      color: #f39c12;
+      margin-bottom: 15px;
+    }
+    .contact-info hr {
+      background: rgba(255,255,255,0.1);
+      margin: 25px 0;
+    }
+    .social-icons a {
+      color: white;
+      font-size: 1.5rem;
+      margin: 0 10px;
+      transition: 0.3s;
+      display: inline-block;
+    }
+    .social-icons a:hover {
+      color: #f39c12;
+      transform: translateY(-5px);
+    }
+    /* Map */
+    .map-container {
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    }
+    /* Floating WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: #25D366;
+      color: white;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      box-shadow: 0 10px 25px rgba(37,211,102,0.4);
+      z-index: 1000;
+      transition: 0.3s;
+      border: none;
+    }
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+      background: #20ba5c;
+    }
+    /* Footer */
+    .footer {
+      background: #0b2e4f;
+      color: white;
+      padding: 40px 0 20px;
+      margin-top: 60px;
+    }
+    .footer a {
+      color: #f39c12;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.5rem; }
+      .section-title { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home"><i class="bi bi-briefcase-fill me-2"></i>Kizon<span>Business</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/256700000000?text=Hello%20Kizon%20Business%20Services%2C%20I%20need%20assistance%20with..." class="whatsapp-float" target="_blank"><i class="bi bi-whatsapp"></i></a>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container" data-aos="fade-up">
+      <div class="row align-items-center">
+        <div class="col-lg-8 mx-auto text-center">
+          <h1>Kizon Business Services</h1>
+          <p class="lead">Your trusted partner for business registration, legal support, and government services in Uganda.</p>
+          <p class="mb-5 fs-5"><i class="bi bi-check-circle-fill text-warning me-2"></i>Reliable • Efficient • Affordable</p>
+          <a href="#services" class="btn btn-primary btn-lg me-3">Explore Services</a>
+          <a href="#contact" class="btn btn-outline-light btn-lg">Get in Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Counters -->
+  <div class="container mb-5" data-aos="fade-up">
+    <div class="row g-4">
+      <div class="col-md-3 col-6"><div class="stat-item"><div class="stat-number counter" data-target="850">0</div><div class="stat-label">Companies Registered</div></div></div>
+      <div class="col-md-3 col-6"><div class="stat-item"><div class="stat-number counter" data-target="1200">0</div><div class="stat-label">Clients Served</div></div></div>
+      <div class="col-md-3 col-6"><div class="stat-item"><div class="stat-number counter" data-target="98">0</div><div class="stat-label">Success Rate (%)</div></div></div>
+      <div class="col-md-3 col-6"><div class="stat-item"><div class="stat-number counter" data-target="15">0</div><div class="stat-label">Years Experience</div></div></div>
+    </div>
+  </div>
+
+  <!-- Services Section -->
+  <section id="services" class="py-5">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-down">Our Services</h2>
+      <p class="text-center mb-5 fs-5" data-aos="fade-up">Comprehensive solutions tailored to individuals, startups, and organizations.</p>
+
+      <!-- Business Registration -->
+      <h4 class="mb-4" data-aos="fade-right"><i class="bi bi-building text-primary me-2"></i> Business Registration</h4>
+      <div class="row g-4 mb-5">
+        <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="100"><div class="service-card"><div class="service-icon"><i class="bi bi-bank2"></i></div><h4>Company Registration</h4><p>Register your limited liability company with Uganda Registration Services Bureau (URSB). Includes certificate, memorandum, and articles.</p></div></div>
+        <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="200"><div class="service-card"><div class="service-icon"><i class="bi bi-tag"></i></div><h4>Business Name Registration</h4><p>Secure your business name and operate as a sole proprietorship or partnership. Quick and hassle‑free.</p></div></div>
+        <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="300"><div class="service-card"><div class="service-icon"><i class="bi bi-upc-scan"></i></div><h4>TIN Registration</h4><p>Obtain your Tax Identification Number from URA for your business. Essential for tax compliance and invoicing.</p></div></div>
+        <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="400"><div class="service-card"><div class="service-icon"><i class="bi bi-heart"></i></div><h4>NGO Registration</h4><p>Register your non-governmental organization with the NGO Bureau and obtain permits to operate legally.</p></div></div>
+      </div>
+
+      <!-- Government & URA Services -->
+      <h4 class="mb-4" data-aos="fade-right"><i class="bi bi-file-earmark-text text-primary me-2"></i> Government & URA Services</h4>
+      <div class="row g-4 mb-5">
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100"><div class="service-card"><div class="service-icon"><i class="bi bi-calculator"></i></div><h4>URA Services</h4><p>Tax registration, filing monthly returns, and compliance assistance with Uganda Revenue Authority. We help you stay compliant.</p></div></div>
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200"><div class="service-card"><div class="service-icon"><i class="bi bi-house-door"></i></div><h4>Land Transfer Processing</h4><p>Handle land title transfers, searches, consents, and registration at the Ministry of Lands. We liaise with surveyors and lawyers.</p></div></div>
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="300"><div class="service-card"><div class="service-icon"><i class="bi bi-passport"></i></div><h4>Passport Applications</h4><p>Assistance with new passport applications, renewals, and corrections. We guide you through the immigration process.</p></div></div>
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="400"><div class="service-card"><div class="service-icon"><i class="bi bi-car-front"></i></div><h4>Driving Permit Applications</h4><p>Guidance through the process of obtaining or renewing your Ugandan driving permit, including provisional and international.</p></div></div>
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="500"><div class="service-card"><div class="service-icon"><i class="bi bi-truck"></i></div><h4>Motor Vehicle Transfers</h4><p>Handle change of ownership, logbook updates, transfer fees, and registration with Uganda Revenue Authority.</p></div></div>
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="600"><div class="service-card"><div class="service-icon"><i class="bi bi-upc-scan"></i></div><h4>Digital Number Plates</h4><p>Apply for new digital number plates for your vehicle. We assist with the entire process at the relevant authorities.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Slider -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">What Our Clients Say</h2>
+      <div class="swiper testimonialSwiper" data-aos="fade-up">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-text">"Kizon made registering my company incredibly easy. They handled everything with URSB and URA, and I had my certificate in 3 days! Highly recommend."</div>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" class="author-img" alt="Client">
+                <div class="author-info"><h6>Paul Mukasa</h6><small>Founder, Mukasa Enterprises</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-text">"I needed to transfer land title and was clueless about the process. The team at Kizon guided me step by step, and now I have my title in my name. Thank you!"</div>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" class="author-img" alt="Client">
+                <div class="author-info"><h6>Grace Auma</h6><small>Homeowner, Kampala</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-text">"Professional, transparent, and fast. They helped me renew my passport while I was abroad – a lifesaver! I trust Kizon completely."</div>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" class="author-img" alt="Client">
+                <div class="author-info"><h6>David Ssebagala</h6><small>Business Consultant</small></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+          <h2 class="section-title text-lg-start">About Kizon Business Services</h2>
+          <p class="about-text">Kizon Business Services is a professional consultancy firm providing reliable, efficient, and affordable business and legal support services in Uganda. We specialize in company registration, business name registration, TIN registration, and NGO registration – helping entrepreneurs and organizations establish and formalize their operations smoothly.</p>
+          <p class="about-text">Beyond business setup, we also assist with URA services, land transfer processing, passport applications, driving permit applications, motor vehicle transfers, and digital number plate applications. Our dedicated team guides clients through every step, ensuring accuracy, compliance, and timely completion.</p>
+          <ul class="values-list">
+            <li><i class="bi bi-check-circle-fill"></i> Professionalism – expert guidance you can trust</li>
+            <li><i class="bi bi-check-circle-fill"></i> Transparency – clear communication and no hidden fees</li>
+            <li><i class="bi bi-check-circle-fill"></i> Customer Satisfaction – your success is our priority</li>
+          </ul>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Team meeting" class="img-fluid rounded-4 shadow">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section id="team" class="py-5">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Meet Our Team</h2>
+      <div class="row">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" class="team-img" alt="Geoffrey Muyonjo">
+            <div class="team-info">
+              <h5>Geoffrey Muyonjo</h5>
+              <p>Founder & Lead Consultant</p>
+              <p class="small text-muted">10+ years in business registration and legal compliance.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" class="team-img" alt="Rebecca Nabatanzi">
+            <div class="team-info">
+              <h5>Rebecca Nabatanzi</h5>
+              <p>Senior Legal Advisor</p>
+              <p class="small text-muted">Expert in land law, NGO registration, and compliance.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" class="team-img" alt="Samuel Okello">
+            <div class="team-info">
+              <h5>Samuel Okello</h5>
+              <p>Tax & URA Specialist</p>
+              <p class="small text-muted">Handles all tax registrations, returns, and compliance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion -->
+  <section id="faq" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Frequently Asked Questions</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item" data-aos="fade-up"><h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">How long does company registration take?</button></h2><div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">Typically 3–5 working days after submission of all required documents. We expedite where possible.</div></div></div>
+            <div class="accordion-item" data-aos="fade-up"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">What documents are needed for TIN registration?</button></h2><div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">For individuals: copy of passport/ID and passport photo. For companies: certificate of incorporation, memorandum, and ID of directors.</div></div></div>
+            <div class="accordion-item" data-aos="fade-up"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">Can you help with land title transfers if I'm abroad?</button></h2><div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Yes, we can handle the process on your behalf with a power of attorney. We'll guide you through the steps.</div></div></div>
+            <div class="accordion-item" data-aos="fade-up"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">Do you offer free initial consultation?</button></h2><div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Absolutely! We offer a 30‑minute free consultation to understand your needs and explain our process.</div></div></div>
+            <div class="accordion-item" data-aos="fade-up"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">What are your fees?</button></h2><div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Our fees are competitive and transparent. We provide a detailed quote before starting any work – no hidden charges.</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section with Map -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Contact Us</h2>
+      <div class="row g-5">
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="contact-info">
+            <i class="bi bi-geo-alt-fill"></i>
+            <h4>Visit Us</h4>
+            <p>Kampala, Uganda<br>Plot 15, Jinja Road, 3rd Floor, Room 307<br>(Office hours by appointment)</p>
+            <hr>
+            <i class="bi bi-telephone-fill"></i>
+            <h4>Call Us</h4>
+            <p>+256 783 118 186<br>+256 705 703 819</p>
+            <hr>
+            <i class="bi bi-envelope-fill"></i>
+            <h4>Email Us</h4>
+            <p>info@kizonbusiness.ug<br>support@kizonbusiness.ug</p>
+            <hr>
+            <div class="social-icons">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-twitter-x"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+              <a href="#"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="card border-0 shadow">
+            <div class="card-body p-4">
+              <h4 class="mb-4">Send us a message</h4>
+              <form id="contactForm">
+                <div class="row">
+                  <div class="col-md-6"><input type="text" class="form-control" placeholder="Your Name" required></div>
+                  <div class="col-md-6"><input type="email" class="form-control" placeholder="Email Address" required></div>
+                </div>
+                <input type="tel" class="form-control" placeholder="Phone Number (optional)">
+                <select class="form-control">
+                  <option>Select Service Interest</option>
+                  <option>Company Registration</option>
+                  <option>Business Name Registration</option>
+                  <option>TIN Registration</option>
+                  <option>NGO Registration</option>
+                  <option>URA Services</option>
+                  <option>Land Transfer</option>
+                  <option>Passport Application</option>
+                  <option>Driving Permit</option>
+                  <option>Motor Vehicle Transfer</option>
+                  <option>Digital Number Plates</option>
+                  <option>Other</option>
+                </select>
+                <textarea class="form-control" rows="4" placeholder="Your message..."></textarea>
+                <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                <p class="text-muted small mt-3 text-center">We'll respond within 24 hours.</p>
+              </form>
+            </div>
+          </div>
+          <!-- Map -->
+          <div class="map-container mt-4">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7536224710127!2d32.582519!3d0.313611!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbc0f9d2b4b8d%3A0x3c9b3f3e3b3f3b3f!2sKampala%2C%20Uganda!5e0!3m2!1sen!2s!4v1680000000000" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6"><p class="mb-0">&copy; 2025 Kizon Business Services. All rights reserved.</p></div>
+        <div class="col-md-6 text-md-end"><a href="#" class="text-white-50 me-3">Privacy Policy</a><a href="#" class="text-white-50">Terms of Use</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    // Initialize AOS
+    AOS.init({ duration: 1000, once: true });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Swiper Testimonials
+    new Swiper('.testimonialSwiper', {
+      loop: true,
+      autoplay: { delay: 5000, disableOnInteraction: false },
+      pagination: { el: '.swiper-pagination', clickable: true },
+      slidesPerView: 1,
+      breakpoints: { 768: { slidesPerView: 2, spaceBetween: 20 } }
+    });
+
+    // Animated Counters
+    const counters = document.querySelectorAll('.counter');
+    const speed = 200;
+    const startCounting = () => {
+      counters.forEach(counter => {
+        const target = +counter.getAttribute('data-target');
+        const count = +counter.innerText;
+        const increment = target / speed;
+        if (count < target) {
+          counter.innerText = Math.ceil(count + increment);
+          setTimeout(startCounting, 1);
+        } else {
+          counter.innerText = target;
+        }
+      });
+    };
+    // Trigger counters when in viewport (simplified: start on page load)
+    window.addEventListener('load', startCounting);
+
+    // Contact form basic validation (prevent actual submit for demo)
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for contacting Kizon Business Services. We will get back to you shortly.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
